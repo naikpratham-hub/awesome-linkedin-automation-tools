@@ -13,6 +13,7 @@ A curated collection of reliable tools for LinkedIn automation, data extraction,
 - [Bearconnect](https://bearconnect.io) — Multi-channel automation suite with warmups, campaigns, and lead workflow tools.
 - [Dux-Soup](https://dux-soup.com) — Automation with integrated lead tracking.
 - [Phantombuster](https://phantombuster.com) — Automated scrapers and LinkedIn workflows.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 - [Zopto](https://zopto.com) — Cloud-based outreach automation.
 - [Octopus CRM](https://octopuscrm.io) — CRM-oriented automation and engagement system.
 
