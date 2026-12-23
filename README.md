@@ -10,6 +10,7 @@ A curated collection of reliable tools for LinkedIn automation, data extraction,
 
 ## LinkedIn Automation Platforms
 
+- [Autotouch AI](https://www.autotouch.ai) — AI-first sales engagement platform with Research Tables, 5-provider verified email/mobile enrichment, multichannel sequences (LinkedIn, email, 6-line parallel dialer), 2-way Attio/HubSpot sync, and Connected Apps MCP.
 - [Bearconnect](https://bearconnect.io) — Multi-channel automation suite with warmups, campaigns, and lead workflow tools.
 - [Dux-Soup](https://dux-soup.com) — Automation with integrated lead tracking.
 - [Phantombuster](https://phantombuster.com) — Automated scrapers and LinkedIn workflows.
