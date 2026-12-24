@@ -13,6 +13,7 @@ A curated collection of reliable tools for LinkedIn automation, data extraction,
 - [Bearconnect](https://bearconnect.io) — Multi-channel automation suite with warmups, campaigns, and lead workflow tools.
 - [Dux-Soup](https://dux-soup.com) — Automation with integrated lead tracking.
 - [Phantombuster](https://phantombuster.com) — Automated scrapers and LinkedIn workflows.
+- [Sofia](https://www.sofia-post.com/en) — Schedule LinkedIn posts and automate publishing through an API or MCP server.
 - [Zopto](https://zopto.com) — Cloud-based outreach automation.
 - [Octopus CRM](https://octopuscrm.io) — CRM-oriented automation and engagement system.
 
