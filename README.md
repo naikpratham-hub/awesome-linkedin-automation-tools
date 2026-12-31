@@ -15,6 +15,7 @@ A curated collection of reliable tools for LinkedIn automation, data extraction,
 - [Phantombuster](https://phantombuster.com) — Automated scrapers and LinkedIn workflows.
 - [Zopto](https://zopto.com) — Cloud-based outreach automation.
 - [Octopus CRM](https://octopuscrm.io) — CRM-oriented automation and engagement system.
+- [LinkedCamp](https://www.linkedcamp.com) — LinkedIn and email outreach automation for lead generation agencies, with campaign sequences, a unified inbox, and a remote MCP server. Paid (from $79/month).
 
 ---
 
